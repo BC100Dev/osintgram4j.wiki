@@ -1,0 +1,1 @@
+A guide towards Scripting for Osintgram4j
